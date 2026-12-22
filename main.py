@@ -18,8 +18,9 @@ RECIPE = (
     "cut that note to the limit and top up alcohol. Shake "
     "daily week one, cure cool dark 28 days total; paper-test "
     "day 14 and 28, pear first, jasmine-rose heart, "
-    "vanilla-musk trail. Patch test inner forearm 24 hours, "
-    "wash off if it itches."
+    "vanilla-musk trail; if sharp, rest seven more days and "
+    "retest. Patch test inner forearm 24 hours, wash off if "
+    "it itches."
 )
 
 
